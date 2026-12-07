@@ -1,0 +1,17 @@
+# environments
+.venv/
+__pycache__/
+*.pyc
+
+# experiment outputs (results are copied in deliberately when publishing)
+results/
+
+# credentials / keys — never commit
+*.pem
+*.key
+.env
+.aws/
+
+# local tooling
+.memsearch/
+.DS_Store
